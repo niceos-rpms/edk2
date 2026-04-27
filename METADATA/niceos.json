@@ -1,0 +1,578 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:edk2:edk2:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "iasl",
+      "bc",
+      "binutils",
+      "dosfstools",
+      "gcc",
+      "gcc-c++",
+      "git",
+      "libuuid-devel",
+      "make",
+      "mtools",
+      "nasm",
+      "perl",
+      "perl(File::Compare)",
+      "perl(File::Copy)",
+      "perl(FindBin)",
+      "perl(IPC::Cmd)",
+      "perl(JSON)",
+      "python3-devel",
+      "python3-virt-firmware >= 24.2",
+      "xorriso",
+      "zlib-devel"
+    ],
+    "Obsoletes": [
+      "efi-shell < 2.2"
+    ],
+    "Provides": [
+      "OVMF = 20251119-1",
+      "edk2-tools",
+      "efi-shell = 2.2"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/edk2@20251119-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": true,
+    "sources_added": 39,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "42f719c1834fbe72ac600ac8c1ef931f2bf714110a5de122806b45af12674fd2",
+  "metadata_format": 2,
+  "package_dir": "edk2",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/edk2.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "edk2-46548b1adac8.tar.xz",
+        "gost12": "06ab334c23def1c4fc12593185ab098b6c84550f2f9175e60ab9e08a2e60af3d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "edk2-46548b1adac8.tar.xz",
+        "remote_url": null,
+        "sha256": "f1db4611ca0c9f8ab51a527f03b23f376e569efa960cf843b2c9da28ec219fdd",
+        "size": 9565408,
+        "token": "edk2-46548b1adac8.tar.xz",
+        "wanted": "edk2-46548b1adac8.tar.xz"
+      },
+      {
+        "dst_name": "openssl-rhel-63b528e6476ff36efcf2cda5c083f3f3d7cf9210.tar.xz",
+        "gost12": "8ca25ce7577a87d1bc607f3f52ff5c612a85b5aab76561df770846a19ec08d3d",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "openssl-rhel-63b528e6476ff36efcf2cda5c083f3f3d7cf9210.tar.xz",
+        "remote_url": null,
+        "sha256": "3520aaeca3148de8858506de6c62d00ab71b671daf36bf9c85bc9fabe33b9f6f",
+        "size": 105947956,
+        "token": "openssl-rhel-63b528e6476ff36efcf2cda5c083f3f3d7cf9210.tar.xz",
+        "wanted": "openssl-rhel-63b528e6476ff36efcf2cda5c083f3f3d7cf9210.tar.xz"
+      },
+      {
+        "dst_name": "edk2-platforms-1e64c1109ae2.tar.xz",
+        "gost12": "29b4f2ac36ffe00b54550ecef7faebfadb3b4af6fa4e9ba42cf548545af053e3",
+        "index": 4,
+        "kind": "Source",
+        "pool_path": "edk2-platforms-1e64c1109ae2.tar.xz",
+        "remote_url": null,
+        "sha256": "4962268230f47430e2f590e7bb30f54ff77f5d1dd3cbece0efc002bde637bb1a",
+        "size": 6394612,
+        "token": "edk2-platforms-1e64c1109ae2.tar.xz",
+        "wanted": "edk2-platforms-1e64c1109ae2.tar.xz"
+      },
+      {
+        "dst_name": "jansson-2.13.1.tar.bz2",
+        "gost12": "6afe02599ceb9ae5f701bc7cb53a0a2c2966e0cc3500ee1c4dd3e6e9f2520ea8",
+        "index": 5,
+        "kind": "Source",
+        "pool_path": "jansson-2.13.1.tar.bz2",
+        "remote_url": null,
+        "sha256": "ee90a0f879d2b7b7159124ff22b937a2a9a8c36d3bb65d1da7dd3f04370a10bd",
+        "size": 430215,
+        "token": "jansson-2.13.1.tar.bz2",
+        "wanted": "jansson-2.13.1.tar.bz2"
+      },
+      {
+        "dst_name": "dtc-1.7.0.tar.xz",
+        "gost12": "c76e1827fb1edacb55adae1f97d6f96f0061da60d80109b40bef4b89750d5822",
+        "index": 6,
+        "kind": "Source",
+        "pool_path": "dtc-1.7.0.tar.xz",
+        "remote_url": null,
+        "sha256": "29edce3d302a15563d8663198bbc398c5a0554765c83830d0d4c0409d21a16c4",
+        "size": 165548,
+        "token": "dtc-1.7.0.tar.xz",
+        "wanted": "dtc-1.7.0.tar.xz"
+      },
+      {
+        "dst_name": "31-edk2-ovmf-2m-raw-x64-sb-enrolled.json",
+        "gost12": "253503af95e7ef92185b25f77534962b69ca15b5557efb260c354bbec15b76dc",
+        "index": 41,
+        "kind": "Source",
+        "pool_path": "31-edk2-ovmf-2m-raw-x64-sb-enrolled.json",
+        "remote_url": null,
+        "sha256": "d99fe3c3dad786a0958379966d6b5e770d70a0b58b2df5ba78ffb3e3e784320a",
+        "size": 776,
+        "token": "31-edk2-ovmf-2m-raw-x64-sb-enrolled.json",
+        "wanted": "31-edk2-ovmf-2m-raw-x64-sb-enrolled.json"
+      },
+      {
+        "dst_name": "41-edk2-ovmf-2m-raw-x64-sb.json",
+        "gost12": "434ca7a3969343a5054e38f73270f3acda7ee333bdcb21d8f49e9d76af9e2896",
+        "index": 43,
+        "kind": "Source",
+        "pool_path": "41-edk2-ovmf-2m-raw-x64-sb.json",
+        "remote_url": null,
+        "sha256": "4529480ed846023ba365cad6cdfbd5b64fdfd656be5270a6fa05e88f202215ea",
+        "size": 728,
+        "token": "41-edk2-ovmf-2m-raw-x64-sb.json",
+        "wanted": "41-edk2-ovmf-2m-raw-x64-sb.json"
+      },
+      {
+        "dst_name": "50-edk2-ovmf-x64-microvm.json",
+        "gost12": "2b13d3396773a56cf5061ff4517321e09b48b35f2f9b27d2408f6982fab7e6c0",
+        "index": 44,
+        "kind": "Source",
+        "pool_path": "50-edk2-ovmf-x64-microvm.json",
+        "remote_url": null,
+        "sha256": "5136200cd26eff9387259b1ca0f352b64298283f990277ac7a1b7a94d87baa27",
+        "size": 389,
+        "token": "50-edk2-ovmf-x64-microvm.json",
+        "wanted": "50-edk2-ovmf-x64-microvm.json"
+      },
+      {
+        "dst_name": "51-edk2-ovmf-2m-raw-x64-nosb.json",
+        "gost12": "6a6384483b87315027f2b000738da00299ecb2bdbf3762c46afba91b99c6cae2",
+        "index": 46,
+        "kind": "Source",
+        "pool_path": "51-edk2-ovmf-2m-raw-x64-nosb.json",
+        "remote_url": null,
+        "sha256": "29f5dcb73c1838d911bba25eb8ef9973d2c7827ffe5d3771502e7314b277f194",
+        "size": 748,
+        "token": "51-edk2-ovmf-2m-raw-x64-nosb.json",
+        "wanted": "51-edk2-ovmf-2m-raw-x64-nosb.json"
+      },
+      {
+        "dst_name": "61-edk2-ovmf-x64-amdsev.json",
+        "gost12": "c8478505d3b88583744ed2c9f996583df0b10e33f52626884dcc7abd0683c212",
+        "index": 47,
+        "kind": "Source",
+        "pool_path": "61-edk2-ovmf-x64-amdsev.json",
+        "remote_url": null,
+        "sha256": "961f9e4d662f2a963d6d695d9014bf25cdf5e2a7cbc70eb12cb443615fb24802",
+        "size": 516,
+        "token": "61-edk2-ovmf-x64-amdsev.json",
+        "wanted": "61-edk2-ovmf-x64-amdsev.json"
+      },
+      {
+        "dst_name": "61-edk2-ovmf-x64-inteltdx.json",
+        "gost12": "e9dd01c5dfa3e5c408cb09d483719d92ee120b0f5a306f79ea7dcc4e3dc2d625",
+        "index": 48,
+        "kind": "Source",
+        "pool_path": "61-edk2-ovmf-x64-inteltdx.json",
+        "remote_url": null,
+        "sha256": "43bb034df6a8c4dfd69b5b7350850a8884873ab09e8d27f18657ecfe0727c65b",
+        "size": 505,
+        "token": "61-edk2-ovmf-x64-inteltdx.json",
+        "wanted": "61-edk2-ovmf-x64-inteltdx.json"
+      },
+      {
+        "dst_name": "60-edk2-ovmf-x64-stateless.json",
+        "gost12": "6d1765da0591eea600e6ee7511486913f84259a8e59b68ac71aec9be5a73cf9b",
+        "index": 49,
+        "kind": "Source",
+        "pool_path": "60-edk2-ovmf-x64-stateless.json",
+        "remote_url": null,
+        "sha256": "5be169b9d77fcc881aeab70aa2750d3aa83e2a9062891afc44f3c3ca7bb84aa0",
+        "size": 555,
+        "token": "60-edk2-ovmf-x64-stateless.json",
+        "wanted": "60-edk2-ovmf-x64-stateless.json"
+      },
+      {
+        "dst_name": "DBXUpdate-20251016.x64.bin",
+        "gost12": "4d8d5370542d2854a8f2754d5d90fe52454f33018b6040e17393ac63c0026cb2",
+        "index": 90,
+        "kind": "Source",
+        "pool_path": "DBXUpdate-20251016.x64.bin",
+        "remote_url": null,
+        "sha256": "74df077175dca7ff8bcd27ce8285656e38097803f803e2d124467273699e4b17",
+        "size": 24053,
+        "token": "DBXUpdate-20251016.x64.bin",
+        "wanted": "DBXUpdate-20251016.x64.bin"
+      },
+      {
+        "dst_name": "0001-BaseTools-do-not-build-BrotliCompress-RH-only.patch",
+        "gost12": "739462923a2754b1a9befc8e1b8b36a3b98049e6895e4af42d31772fc9e7ecf9",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "0001-BaseTools-do-not-build-BrotliCompress-RH-only.patch",
+        "remote_url": null,
+        "sha256": "f1f9c6c9df641b2be04283c6a9b6da7e07722d37e093c4e9e0c9950900277d14",
+        "size": 1368,
+        "token": "0001-BaseTools-do-not-build-BrotliCompress-RH-only.patch",
+        "wanted": "0001-BaseTools-do-not-build-BrotliCompress-RH-only.patch"
+      },
+      {
+        "dst_name": "0002-MdeModulePkg-remove-package-private-Brotli-include-p.patch",
+        "gost12": "684ed8923f7899fa59ea6ff4b9df4752aab4547e8e63f11ba63d5521d0eb127d",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "0002-MdeModulePkg-remove-package-private-Brotli-include-p.patch",
+        "remote_url": null,
+        "sha256": "4e7fa75935bf5c8dabf9390a087c0a5d3425384d85957c86e8ce682b7c5d3445",
+        "size": 1741,
+        "token": "0002-MdeModulePkg-remove-package-private-Brotli-include-p.patch",
+        "wanted": "0002-MdeModulePkg-remove-package-private-Brotli-include-p.patch"
+      },
+      {
+        "dst_name": "0003-MdeModulePkg-TerminalDxe-set-xterm-resolution-on-mod.patch",
+        "gost12": "19a52695e4b89b318bd98bebfe3874af96c6aba11b8fe9a1023b153483eccc10",
+        "index": 3,
+        "kind": "Patch",
+        "pool_path": "0003-MdeModulePkg-TerminalDxe-set-xterm-resolution-on-mod.patch",
+        "remote_url": null,
+        "sha256": "53ed6bfead6d8d2dfef51e46a85573a191fde225c92739b7faa70a69d21f334e",
+        "size": 7001,
+        "token": "0003-MdeModulePkg-TerminalDxe-set-xterm-resolution-on-mod.patch",
+        "wanted": "0003-MdeModulePkg-TerminalDxe-set-xterm-resolution-on-mod.patch"
+      },
+      {
+        "dst_name": "0004-OvmfPkg-take-PcdResizeXterm-from-the-QEMU-command-li.patch",
+        "gost12": "84b6a7cbe63a98a65335007ba4f7c6a6298651cf7118ebb9e40597fc3e0e8579",
+        "index": 4,
+        "kind": "Patch",
+        "pool_path": "0004-OvmfPkg-take-PcdResizeXterm-from-the-QEMU-command-li.patch",
+        "remote_url": null,
+        "sha256": "dda5e1d2e8541dfe711eb6d3fc07b4c317f11517e6d8ae18cb0078f6b2a5a2ac",
+        "size": 8923,
+        "token": "0004-OvmfPkg-take-PcdResizeXterm-from-the-QEMU-command-li.patch",
+        "wanted": "0004-OvmfPkg-take-PcdResizeXterm-from-the-QEMU-command-li.patch"
+      },
+      {
+        "dst_name": "0005-ArmVirtPkg-take-PcdResizeXterm-from-the-QEMU-command.patch",
+        "gost12": "f73540196d254f79599f3be5d2ddf155064ab662f6cef198e2a916970fc0dfde",
+        "index": 5,
+        "kind": "Patch",
+        "pool_path": "0005-ArmVirtPkg-take-PcdResizeXterm-from-the-QEMU-command.patch",
+        "remote_url": null,
+        "sha256": "845f3f3e742bebe7a9971370c623060e3691aa1ffdf06eb28d62acf211d51308",
+        "size": 8117,
+        "token": "0005-ArmVirtPkg-take-PcdResizeXterm-from-the-QEMU-command.patch",
+        "wanted": "0005-ArmVirtPkg-take-PcdResizeXterm-from-the-QEMU-command.patch"
+      },
+      {
+        "dst_name": "0006-OvmfPkg-enable-DEBUG_VERBOSE-RHEL-only.patch",
+        "gost12": "370db9c9efa3bffc119517692a151fad14bfc97e4da139f8e71d128dc5ff9a38",
+        "index": 6,
+        "kind": "Patch",
+        "pool_path": "0006-OvmfPkg-enable-DEBUG_VERBOSE-RHEL-only.patch",
+        "remote_url": null,
+        "sha256": "84cbf8fc52cd4597abe588b568d549a5404bbb8ed049cdcfd3d756197160565e",
+        "size": 4432,
+        "token": "0006-OvmfPkg-enable-DEBUG_VERBOSE-RHEL-only.patch",
+        "wanted": "0006-OvmfPkg-enable-DEBUG_VERBOSE-RHEL-only.patch"
+      },
+      {
+        "dst_name": "0007-OvmfPkg-silence-DEBUG_VERBOSE-0x00400000-in-QemuVide.patch",
+        "gost12": "020e7c9f2b07a065774d47ff3e9289e9f7a602da91b687c87ce35a0f0fcedd47",
+        "index": 7,
+        "kind": "Patch",
+        "pool_path": "0007-OvmfPkg-silence-DEBUG_VERBOSE-0x00400000-in-QemuVide.patch",
+        "remote_url": null,
+        "sha256": "21de276e4a568709f153af325319a7c15155a394ee983cb9b96fb4b15b5e72dc",
+        "size": 5930,
+        "token": "0007-OvmfPkg-silence-DEBUG_VERBOSE-0x00400000-in-QemuVide.patch",
+        "wanted": "0007-OvmfPkg-silence-DEBUG_VERBOSE-0x00400000-in-QemuVide.patch"
+      },
+      {
+        "dst_name": "0008-ArmVirtPkg-silence-DEBUG_VERBOSE-0x00400000-in-QemuR.patch",
+        "gost12": "87109ae3685eeac511b884b120fcd3217d689676794c7a8f3c72f26e9eebcae0",
+        "index": 8,
+        "kind": "Patch",
+        "pool_path": "0008-ArmVirtPkg-silence-DEBUG_VERBOSE-0x00400000-in-QemuR.patch",
+        "remote_url": null,
+        "sha256": "7c6684e76abb61feb82a5e93fa8c3d6d6ef5c1ae4e7924faf3c4ab0ec2d73242",
+        "size": 3718,
+        "token": "0008-ArmVirtPkg-silence-DEBUG_VERBOSE-0x00400000-in-QemuR.patch",
+        "wanted": "0008-ArmVirtPkg-silence-DEBUG_VERBOSE-0x00400000-in-QemuR.patch"
+      },
+      {
+        "dst_name": "0009-OvmfPkg-QemuRamfbDxe-Do-not-report-DXE-failure-on-Aa.patch",
+        "gost12": "eb5ecd2dbc2c07c95b4f407b455943ea106f8fc128f2aa9368facf4dd4f0dd5d",
+        "index": 9,
+        "kind": "Patch",
+        "pool_path": "0009-OvmfPkg-QemuRamfbDxe-Do-not-report-DXE-failure-on-Aa.patch",
+        "remote_url": null,
+        "sha256": "4dc5611c60ea935b620c54f00de046fdce9a4699196ffd56e26bc33c581c448a",
+        "size": 3584,
+        "token": "0009-OvmfPkg-QemuRamfbDxe-Do-not-report-DXE-failure-on-Aa.patch",
+        "wanted": "0009-OvmfPkg-QemuRamfbDxe-Do-not-report-DXE-failure-on-Aa.patch"
+      },
+      {
+        "dst_name": "0010-OvmfPkg-silence-EFI_D_VERBOSE-0x00400000-in-NvmExpre.patch",
+        "gost12": "b5dac4fe70e3186a98a0c609bbf6000b0ec18ff3d888642803c0cd1e2ef159d7",
+        "index": 10,
+        "kind": "Patch",
+        "pool_path": "0010-OvmfPkg-silence-EFI_D_VERBOSE-0x00400000-in-NvmExpre.patch",
+        "remote_url": null,
+        "sha256": "b0eff8cf631bbfbafc809b5e7548e013a0913895d460c7e1fe6998411d982109",
+        "size": 4741,
+        "token": "0010-OvmfPkg-silence-EFI_D_VERBOSE-0x00400000-in-NvmExpre.patch",
+        "wanted": "0010-OvmfPkg-silence-EFI_D_VERBOSE-0x00400000-in-NvmExpre.patch"
+      },
+      {
+        "dst_name": "0011-OvmfPkg-QemuKernelLoaderFsDxe-suppress-error-on-no-k.patch",
+        "gost12": "2fe2ffab2b4f399d6a4bfc695b6853130ede8f9a7a77467e4b03b9679516ccb5",
+        "index": 11,
+        "kind": "Patch",
+        "pool_path": "0011-OvmfPkg-QemuKernelLoaderFsDxe-suppress-error-on-no-k.patch",
+        "remote_url": null,
+        "sha256": "bd0e5bebce013564a6131ea02d5658de59d8cd41e18d9444464b7c0d20b11736",
+        "size": 3413,
+        "token": "0011-OvmfPkg-QemuKernelLoaderFsDxe-suppress-error-on-no-k.patch",
+        "wanted": "0011-OvmfPkg-QemuKernelLoaderFsDxe-suppress-error-on-no-k.patch"
+      },
+      {
+        "dst_name": "0012-SecurityPkg-Tcg2Dxe-suppress-error-on-no-swtpm-in-si.patch",
+        "gost12": "723f7d365d82c67347328212153edfeccf82fedd88764c02d5d57bdb549d86b0",
+        "index": 12,
+        "kind": "Patch",
+        "pool_path": "0012-SecurityPkg-Tcg2Dxe-suppress-error-on-no-swtpm-in-si.patch",
+        "remote_url": null,
+        "sha256": "0cda11bb28fe8ef4dd3e0044287de1da587e0290690951f7a5fcf6eca9b4d8c5",
+        "size": 3179,
+        "token": "0012-SecurityPkg-Tcg2Dxe-suppress-error-on-no-swtpm-in-si.patch",
+        "wanted": "0012-SecurityPkg-Tcg2Dxe-suppress-error-on-no-swtpm-in-si.patch"
+      },
+      {
+        "dst_name": "0013-CryptoPkg-CrtLib-add-stat.h.patch",
+        "gost12": "e6c1a0081a07dc826133016f88581627867f64b058f0749e522be0ead7eb95cf",
+        "index": 13,
+        "kind": "Patch",
+        "pool_path": "0013-CryptoPkg-CrtLib-add-stat.h.patch",
+        "remote_url": null,
+        "sha256": "715939821f3fa3f5e728186ff06c3f5d7997b370778a7b5c182bab29cb54c946",
+        "size": 862,
+        "token": "0013-CryptoPkg-CrtLib-add-stat.h.patch",
+        "wanted": "0013-CryptoPkg-CrtLib-add-stat.h.patch"
+      },
+      {
+        "dst_name": "0014-CryptoPkg-CrtLib-add-access-open-read-write-close-sy.patch",
+        "gost12": "59bf23362746a8137a572268b474abfe19b3d8d20d963dc87501139e6a2e2db0",
+        "index": 14,
+        "kind": "Patch",
+        "pool_path": "0014-CryptoPkg-CrtLib-add-access-open-read-write-close-sy.patch",
+        "remote_url": null,
+        "sha256": "5af8bdb247c8236c67cde8f97298214e61e96defd8070f7ff1b35bbb5c2e8a23",
+        "size": 2559,
+        "token": "0014-CryptoPkg-CrtLib-add-access-open-read-write-close-sy.patch",
+        "wanted": "0014-CryptoPkg-CrtLib-add-access-open-read-write-close-sy.patch"
+      },
+      {
+        "dst_name": "0015-OvmfPkg-set-PcdVariableStoreSize-PcdMaxVolatileVaria.patch",
+        "gost12": "f34ef42f268c349d9703d3cc2913a2cca2c4823792bc7e2a0e58d705f8de9e08",
+        "index": 15,
+        "kind": "Patch",
+        "pool_path": "0015-OvmfPkg-set-PcdVariableStoreSize-PcdMaxVolatileVaria.patch",
+        "remote_url": null,
+        "sha256": "13720fb81e5878e67d366b6c236d9a4d372d665ef3abf8dcf66b57cdaf3a6025",
+        "size": 2889,
+        "token": "0015-OvmfPkg-set-PcdVariableStoreSize-PcdMaxVolatileVaria.patch",
+        "wanted": "0015-OvmfPkg-set-PcdVariableStoreSize-PcdMaxVolatileVaria.patch"
+      },
+      {
+        "dst_name": "0016-silence-.-has-a-LOAD-segment-with-RWX-permissions-wa.patch",
+        "gost12": "254d54243b7b8eda882064e86a47ab7121ff7e864275b8a09cf49e15ab374232",
+        "index": 16,
+        "kind": "Patch",
+        "pool_path": "0016-silence-.-has-a-LOAD-segment-with-RWX-permissions-wa.patch",
+        "remote_url": null,
+        "sha256": "8a1d693e3a2377040500333f3232036f14ff56c11d172df0b91840d60c8d86bb",
+        "size": 1764,
+        "token": "0016-silence-.-has-a-LOAD-segment-with-RWX-permissions-wa.patch",
+        "wanted": "0016-silence-.-has-a-LOAD-segment-with-RWX-permissions-wa.patch"
+      },
+      {
+        "dst_name": "0017-OvmfPkg-X64-add-opt-org.tianocore-UninstallMemAttrPr.patch",
+        "gost12": "cb70c89e23b759905e46668cbf0620fe3119f000c23e8b946bf62509d947bb6d",
+        "index": 17,
+        "kind": "Patch",
+        "pool_path": "0017-OvmfPkg-X64-add-opt-org.tianocore-UninstallMemAttrPr.patch",
+        "remote_url": null,
+        "sha256": "e9face437a77875e34f6919d3d9608015eeb64443717acc1bdf306db01cd9bc2",
+        "size": 4186,
+        "token": "0017-OvmfPkg-X64-add-opt-org.tianocore-UninstallMemAttrPr.patch",
+        "wanted": "0017-OvmfPkg-X64-add-opt-org.tianocore-UninstallMemAttrPr.patch"
+      },
+      {
+        "dst_name": "0018-openssl-silence-unused-variable-warning.patch",
+        "gost12": "e7d0e9f023293b7004a07633863a0534a5156b0acda89e5455b038dffd7bc019",
+        "index": 18,
+        "kind": "Patch",
+        "pool_path": "0018-openssl-silence-unused-variable-warning.patch",
+        "remote_url": null,
+        "sha256": "166520429cd23cdd41afa1baf3be3436d6c9a986172d9b4434e826b960bcf430",
+        "size": 12122,
+        "token": "0018-openssl-silence-unused-variable-warning.patch",
+        "wanted": "0018-openssl-silence-unused-variable-warning.patch"
+      },
+      {
+        "dst_name": "0019-OvmfPkg-PlatformDxe-register-page-fault-handler-for-.patch",
+        "gost12": "b67b4d0ed29fe08e2ad5efada2f432186b840f7ea4f5dfd8eb18fdc9215d21d4",
+        "index": 19,
+        "kind": "Patch",
+        "pool_path": "0019-OvmfPkg-PlatformDxe-register-page-fault-handler-for-.patch",
+        "remote_url": null,
+        "sha256": "ae27adbb8789e950ba66393047ebf9e04c596d14cf31f70cf3c83038f1f28960",
+        "size": 13807,
+        "token": "0019-OvmfPkg-PlatformDxe-register-page-fault-handler-for-.patch",
+        "wanted": "0019-OvmfPkg-PlatformDxe-register-page-fault-handler-for-.patch"
+      },
+      {
+        "dst_name": "0020-OvmfPkg-PlatformDxe-add-check-for-1g-page-support.patch",
+        "gost12": "42742a7a9de72d433c0110c123b1e6f15d470845bcaf25da57a183fb9fae6c4a",
+        "index": 20,
+        "kind": "Patch",
+        "pool_path": "0020-OvmfPkg-PlatformDxe-add-check-for-1g-page-support.patch",
+        "remote_url": null,
+        "sha256": "230d457fa225bce66cd29237b23c77a0373872c5679a846dae248ba36bc07aa3",
+        "size": 3569,
+        "token": "0020-OvmfPkg-PlatformDxe-add-check-for-1g-page-support.patch",
+        "wanted": "0020-OvmfPkg-PlatformDxe-add-check-for-1g-page-support.patch"
+      },
+      {
+        "dst_name": "0021-UefiCpuPkg-CpuExceptionHandlerLib-fix-push-instructi.patch",
+        "gost12": "6d62502e3f2639a6358f592bcd85565ce5a6c7451bcea41daee56e80371bb8a8",
+        "index": 21,
+        "kind": "Patch",
+        "pool_path": "0021-UefiCpuPkg-CpuExceptionHandlerLib-fix-push-instructi.patch",
+        "remote_url": null,
+        "sha256": "bb66a7e023ff6204766ff5bccc290eb4096df8aad397be80f26bf7c471a2feb8",
+        "size": 1620,
+        "token": "0021-UefiCpuPkg-CpuExceptionHandlerLib-fix-push-instructi.patch",
+        "wanted": "0021-UefiCpuPkg-CpuExceptionHandlerLib-fix-push-instructi.patch"
+      },
+      {
+        "dst_name": "0022-OvmfPkg-PlatformPei-Do-not-enable-S3-support-for-con.patch",
+        "gost12": "f6c57f3898d78c0462953c57c2a1fb63ec44f53bb54d87275c8aa137ce84f501",
+        "index": 22,
+        "kind": "Patch",
+        "pool_path": "0022-OvmfPkg-PlatformPei-Do-not-enable-S3-support-for-con.patch",
+        "remote_url": null,
+        "sha256": "494c03781bf4d9a8a9b9c786645c26e6a2dacdf742f40c34f7b16794de8267a9",
+        "size": 1058,
+        "token": "0022-OvmfPkg-PlatformPei-Do-not-enable-S3-support-for-con.patch",
+        "wanted": "0022-OvmfPkg-PlatformPei-Do-not-enable-S3-support-for-con.patch"
+      },
+      {
+        "dst_name": "0023-OvmfPkg-MemDebugLogLib-use-AcquireSpinLockOrFail.patch",
+        "gost12": "cbeec063319f3804fdc13a72ee5e28149bf57d28fa6d8e0d8dd422611b37e2d8",
+        "index": 23,
+        "kind": "Patch",
+        "pool_path": "0023-OvmfPkg-MemDebugLogLib-use-AcquireSpinLockOrFail.patch",
+        "remote_url": null,
+        "sha256": "52bf8028cc84a3cf6ceeddcc7de0fcc67c375ab9a8080be2f5314015e02d36e6",
+        "size": 1876,
+        "token": "0023-OvmfPkg-MemDebugLogLib-use-AcquireSpinLockOrFail.patch",
+        "wanted": "0023-OvmfPkg-MemDebugLogLib-use-AcquireSpinLockOrFail.patch"
+      },
+      {
+        "dst_name": "0024-BaseTools-EfiRom-fix-compiler-warning.patch",
+        "gost12": "78ecb0573085fa534ce5e0381e88a2a21ed44c9aab28397e0028636398051ae0",
+        "index": 24,
+        "kind": "Patch",
+        "pool_path": "0024-BaseTools-EfiRom-fix-compiler-warning.patch",
+        "remote_url": null,
+        "sha256": "74b7db6a1ae70baf58fb4d51f0a7ef796fd613191d2ab42b0c2ba2b9dcf2216e",
+        "size": 1285,
+        "token": "0024-BaseTools-EfiRom-fix-compiler-warning.patch",
+        "wanted": "0024-BaseTools-EfiRom-fix-compiler-warning.patch"
+      },
+      {
+        "dst_name": "0025-OvmfPkg-PlatformInitLib-reserve-igvm-parameter-area.patch",
+        "gost12": "0585ef89bc302c3e173169dec02e50a644ec17ffb43845ff097794bfc58a7573",
+        "index": 25,
+        "kind": "Patch",
+        "pool_path": "0025-OvmfPkg-PlatformInitLib-reserve-igvm-parameter-area.patch",
+        "remote_url": null,
+        "sha256": "9044fd2d6c4b6e89df8b628af3fa291a221be7ccea591fc4d5a604e6c21b760b",
+        "size": 2936,
+        "token": "0025-OvmfPkg-PlatformInitLib-reserve-igvm-parameter-area.patch",
+        "wanted": "0025-OvmfPkg-PlatformInitLib-reserve-igvm-parameter-area.patch"
+      },
+      {
+        "dst_name": "0026-OvmfPkg-X86QemuLoadImageLib-flip-default-for-EnableL.patch",
+        "gost12": "9bdcf5d5a1fd8b2d1e23aa6c4ad95d8af21264ae46251651105960d712f5c3b1",
+        "index": 26,
+        "kind": "Patch",
+        "pool_path": "0026-OvmfPkg-X86QemuLoadImageLib-flip-default-for-EnableL.patch",
+        "remote_url": null,
+        "sha256": "12877129e16a8652d7af5555224ad271fc45b6b04ac00990c9e9cb6128ae8eed",
+        "size": 3482,
+        "token": "0026-OvmfPkg-X86QemuLoadImageLib-flip-default-for-EnableL.patch",
+        "wanted": "0026-OvmfPkg-X86QemuLoadImageLib-flip-default-for-EnableL.patch"
+      }
+    ],
+    "patches_total": 26,
+    "sources_total": 13,
+    "total": 39
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "20251119-1",
+    "gost12": "57ed129dc28303efced8e6414f8ed953b4d191e19baa2d915676a1ceae2496d6",
+    "license": "Apache-2.0 AND (BSD-2-Clause OR GPL-2.0-or-later) AND BSD-2-Clause-Patent AND BSD-3-Clause AND BSD-4-Clause AND ISC AND MIT",
+    "name_tag": "edk2",
+    "preprocessed_sha256": "e896bccd50e09564364ef0ddec06958332ae0db9ca6c46fafdfe2b117f59e13e",
+    "release": "1",
+    "sha256": "c74452e35de64718aab814a927ff0e85399a1aab901e847fa88b5c3c824fe06c",
+    "summary": "EFI Development Kit II (UEFI firmware for QEMU/KVM)",
+    "url": "http://www.tianocore.org",
+    "version": "20251119"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.tianocore.org"
+    ]
+  }
+}
